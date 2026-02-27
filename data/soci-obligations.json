@@ -1,0 +1,60 @@
+{
+  "framework": "Security of Critical Infrastructure Act 2018 (Cth)",
+  "version": "2024 amendments",
+  "regulator": "Cyber and Infrastructure Security Centre (CISC)",
+  "sectors": [
+    "communications",
+    "data storage and processing",
+    "defence industry",
+    "education and research",
+    "energy",
+    "financial services and markets",
+    "food and grocery",
+    "health care and medical",
+    "space technology",
+    "transport",
+    "water and sewerage"
+  ],
+  "core_obligations": [
+    {
+      "obligation": "Asset Registration",
+      "description": "Register critical infrastructure assets with the CISC.",
+      "threshold": "Assets declared as critical infrastructure assets by the Minister.",
+      "timeframe": "Within 30 days of asset being declared critical infrastructure."
+    },
+    {
+      "obligation": "Incident Reporting — Serious Cyber Incidents",
+      "description": "Report serious cyber security incidents affecting systems that underpin critical infrastructure assets.",
+      "timeframe": "Within 12 hours of becoming aware.",
+      "reporting_to": "Australian Signals Directorate (ASD)"
+    },
+    {
+      "obligation": "Incident Reporting — Other Cyber Incidents",
+      "description": "Report cyber security incidents that have had a significant impact on availability of the critical infrastructure asset.",
+      "timeframe": "Within 72 hours of becoming aware.",
+      "reporting_to": "CISC"
+    },
+    {
+      "obligation": "Critical Infrastructure Risk Management Program (CIRMP)",
+      "description": "Develop, implement, maintain, and review a CIRMP addressing material risks from hazards.",
+      "hazards": ["Cyber and information security", "Physical and natural hazards", "Supply chain", "Personnel"],
+      "review_frequency": "Annual",
+      "report_to_minister": "Annual report to Home Affairs Minister"
+    },
+    {
+      "obligation": "Government Step-in Powers",
+      "description": "Comply with Australian Government directions to intervene in response to serious cyber attacks.",
+      "trigger": "Serious cyber attack that is impacting or threatens to impact critical infrastructure."
+    },
+    {
+      "obligation": "Positive Security Obligations (PSOs)",
+      "description": "Enhanced obligations for systems of national significance (SoNS), including enhanced incident response planning, vulnerability management, and information sharing.",
+      "applicability": "Only for assets declared as Systems of National Significance by the Minister."
+    }
+  ],
+  "ism_alignment": {
+    "incident_reporting": ["ISM-1785", "ISM-1786"],
+    "risk_management": ["ISM-0039", "ISM-0040"],
+    "vulnerability_management": ["ISM-1501", "ISM-1900"]
+  }
+}

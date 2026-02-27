@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.js.map
+reports/
+__pycache__/
+*.pyc
+.venv/
+python/build/
+python/*.egg-info/
+.DS_Store

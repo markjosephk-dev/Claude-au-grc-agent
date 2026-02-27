@@ -1,0 +1,176 @@
+{
+  "framework": "Australian Government Information Security Manual (ISM)",
+  "version": "March 2024",
+  "source": "https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism",
+  "note": "This is a representative subset. Use the full ISM from cyber.gov.au for production assessments.",
+  "control_groups": [
+    {
+      "group": "Guidelines for Cyber Security Roles",
+      "controls": [
+        {
+          "id": "ISM-0026",
+          "description": "A Chief Information Security Officer (CISO), or equivalent role, is responsible for the information security program.",
+          "requirement": "SHOULD",
+          "applicability": ["UNOFFICIAL", "OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": null
+        },
+        {
+          "id": "ISM-0027",
+          "description": "Cyber security responsibilities are documented in position descriptions.",
+          "requirement": "SHOULD",
+          "applicability": ["UNOFFICIAL", "OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": null
+        }
+      ]
+    },
+    {
+      "group": "Guidelines for Multi-Factor Authentication",
+      "controls": [
+        {
+          "id": "ISM-1173",
+          "description": "MFA is used to authenticate users to an organisation's internet-facing services.",
+          "requirement": "MUST",
+          "applicability": ["OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Multi-Factor Authentication"
+        },
+        {
+          "id": "ISM-1679",
+          "description": "MFA is used to authenticate users of a system when they connect via a VPN or other remote access service.",
+          "requirement": "MUST",
+          "applicability": ["OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Multi-Factor Authentication"
+        },
+        {
+          "id": "ISM-1681",
+          "description": "Phishing-resistant MFA is used for privileged users.",
+          "requirement": "MUST",
+          "applicability": ["PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Multi-Factor Authentication"
+        }
+      ]
+    },
+    {
+      "group": "Guidelines for System Patching",
+      "controls": [
+        {
+          "id": "ISM-1900",
+          "description": "Security vulnerabilities in internet-facing services assessed as extreme risk are patched, updated or mitigated within 48 hours.",
+          "requirement": "MUST",
+          "applicability": ["UNOFFICIAL", "OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Patch Applications"
+        },
+        {
+          "id": "ISM-1501",
+          "description": "A vulnerability scanner is used at least fortnightly to identify missing patches or updates for security vulnerabilities.",
+          "requirement": "SHOULD",
+          "applicability": ["OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Patch Applications"
+        },
+        {
+          "id": "ISM-0109",
+          "description": "An operating system that is no longer supported by its vendor is not used.",
+          "requirement": "MUST",
+          "applicability": ["UNOFFICIAL", "OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Patch Operating Systems"
+        }
+      ]
+    },
+    {
+      "group": "Guidelines for Application Control",
+      "controls": [
+        {
+          "id": "ISM-0140",
+          "description": "Application control is implemented on all workstations.",
+          "requirement": "MUST",
+          "applicability": ["OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Application Control"
+        },
+        {
+          "id": "ISM-1490",
+          "description": "Application control is implemented on all servers.",
+          "requirement": "SHOULD",
+          "applicability": ["PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Application Control"
+        },
+        {
+          "id": "ISM-1656",
+          "description": "Microsoft's recommended application control block rules are implemented.",
+          "requirement": "SHOULD",
+          "applicability": ["OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Application Control"
+        }
+      ]
+    },
+    {
+      "group": "Guidelines for Data Backups",
+      "controls": [
+        {
+          "id": "ISM-1511",
+          "description": "Backups of important information, software and configuration settings are performed and retained with a frequency and retention period in accordance with business continuity requirements.",
+          "requirement": "MUST",
+          "applicability": ["UNOFFICIAL", "OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Regular Backups"
+        },
+        {
+          "id": "ISM-1515",
+          "description": "Restoration of backups is tested at least annually.",
+          "requirement": "SHOULD",
+          "applicability": ["OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Regular Backups"
+        },
+        {
+          "id": "ISM-1517",
+          "description": "Unprivileged accounts are not able to access backups belonging to other accounts.",
+          "requirement": "MUST",
+          "applicability": ["PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Regular Backups"
+        }
+      ]
+    },
+    {
+      "group": "Guidelines for Incident Management",
+      "controls": [
+        {
+          "id": "ISM-1785",
+          "description": "An incident response plan is created and maintained.",
+          "requirement": "MUST",
+          "applicability": ["OFFICIAL", "OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": null
+        },
+        {
+          "id": "ISM-1786",
+          "description": "Cyber security incidents are reported to ASD as soon as practical after they occur or are discovered.",
+          "requirement": "MUST",
+          "applicability": ["OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": null
+        }
+      ]
+    },
+    {
+      "group": "Guidelines for Access Control",
+      "controls": [
+        {
+          "id": "ISM-1175",
+          "description": "Privileged access to systems, applications and data repositories is validated when first requested and revalidated at least annually.",
+          "requirement": "MUST",
+          "applicability": ["OFFICIAL:Sensitive", "PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Restrict Administrative Privileges"
+        },
+        {
+          "id": "ISM-1507",
+          "description": "Privileged accounts are prevented from accessing the internet, email, and web services.",
+          "requirement": "MUST",
+          "applicability": ["PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Restrict Administrative Privileges"
+        },
+        {
+          "id": "ISM-1784",
+          "description": "Just-in-time administration is implemented for privileged access to systems.",
+          "requirement": "SHOULD",
+          "applicability": ["PROTECTED", "SECRET", "TOP SECRET"],
+          "essential_eight_mapping": "Restrict Administrative Privileges"
+        }
+      ]
+    }
+  ]
+}

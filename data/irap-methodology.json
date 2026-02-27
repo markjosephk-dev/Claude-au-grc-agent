@@ -1,0 +1,392 @@
+{
+  "framework": "IRAP Assessment Methodology",
+  "full_name": "Information Security Registered Assessors Program",
+  "authority": "Australian Signals Directorate (ASD)",
+  "version": "2024",
+  "source": "https://www.cyber.gov.au/resources-business-and-government/assessment-and-evaluation-programs/irap",
+
+  "overview": {
+    "purpose": "IRAP provides a framework for trusted, skilled security professionals to assess Australian Government systems against the ISM. IRAP assessors are endorsed by ASD and independently verify that systems handling government information are appropriately secured.",
+    "when_required": [
+      "Systems handling PROTECTED or above classification information",
+      "Cloud services used by Australian Government agencies",
+      "Systems processing significant volumes of OFFICIAL:Sensitive information",
+      "Hosting Certification Framework (HCF) certification",
+      "Systems designated as critical to government operations"
+    ],
+    "assessor_requirement": "All IRAP assessments must be conducted by an ASD-endorsed IRAP assessor. Self-assessment does not constitute a formal IRAP assessment.",
+    "outcome": "A Security Assessment Report (SAR) that supports the Authorising Officer (AO) in making an informed risk acceptance decision."
+  },
+
+  "assessment_types": [
+    {
+      "type": "Full Assessment",
+      "description": "Comprehensive assessment of all ISM controls applicable to the system's classification. Required for new systems or after significant change.",
+      "typical_duration": "4–12 weeks depending on system complexity"
+    },
+    {
+      "type": "Limited Assessment",
+      "description": "Targeted assessment of specific control domains or changes since last assessment. Relies on a valid prior Full Assessment.",
+      "typical_duration": "1–4 weeks"
+    },
+    {
+      "type": "Continuous Assessment",
+      "description": "Ongoing monitoring and periodic review against ISM controls as part of a continuous authorisation model.",
+      "typical_duration": "Ongoing with periodic reviews (e.g. annually)"
+    }
+  ],
+
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Planning and Scoping",
+      "description": "Establish the scope, approach, and logistics of the assessment.",
+      "activities": [
+        "Define the system boundary — what is in and out of scope",
+        "Identify all information classifications processed, stored, or communicated",
+        "Identify all interconnected systems and their classification levels",
+        "Agree assessment type (full / limited / continuous)",
+        "Agree assessment methodology and schedule with system owner",
+        "Issue document request list (DRL) to system owner",
+        "Identify key personnel (System Owner, CISO, technical contacts)",
+        "Confirm Authorising Officer (AO) details"
+      ],
+      "deliverables": [
+        "Assessment Scope Statement",
+        "Assessment Plan",
+        "Document Request List (DRL)",
+        "Interview schedule"
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Documentation Review",
+      "description": "Review all system documentation against ISM requirements.",
+      "activities": [
+        "Review System Security Plan (SSP) against ISM controls",
+        "Review Security Risk Assessment (SRA) methodology and findings",
+        "Review Security Architecture — logical and physical",
+        "Review network and data flow diagrams",
+        "Review policies and procedures (patch, access, incident, backup, change)",
+        "Review previous assessment reports and outstanding RTP items",
+        "Review vulnerability scan and penetration test reports",
+        "Review audit log configuration and review procedures",
+        "Review user access matrix and privileged account register"
+      ],
+      "key_documents": [
+        "System Security Plan (SSP)",
+        "Security Risk Assessment (SRA)",
+        "Security Architecture document",
+        "Network diagrams — logical and physical",
+        "Data flow diagrams",
+        "Asset register",
+        "User access matrix / privileged account register",
+        "Vulnerability scan reports (must be < 90 days old)",
+        "Penetration test reports (must be < 2 years old)",
+        "Incident response plan (IRP)",
+        "Business continuity plan (BCP) / Disaster recovery plan (DRP)",
+        "Change management records (last 12 months)",
+        "Patch management policy and evidence of compliance",
+        "Security awareness training records",
+        "Supplier / third-party security assessment evidence",
+        "Previous SAR and Risk Treatment Plan (RTP) with status updates",
+        "Authorisation to Operate (ATO) or equivalent"
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Technical Assessment",
+      "description": "Hands-on technical verification of control implementation.",
+      "activities": [
+        "Configuration review — OS hardening (ASD hardening guides)",
+        "Configuration review — network devices (firewalls, routers, switches)",
+        "Configuration review — web application and application server",
+        "Configuration review — directory services (Active Directory / Entra ID)",
+        "Privileged access review — PAM tooling, JIT, PAWs",
+        "Application control review — allowlisting configuration",
+        "Multi-factor authentication review — methods, enforcement, exceptions",
+        "Patch management verification — scan results vs actual patch state",
+        "Logging and monitoring review — SIEM, log retention, alert rules",
+        "Backup and recovery review — configuration, test results",
+        "Encryption review — at rest and in transit, key management",
+        "Network segmentation review — VLAN, firewall rule base",
+        "Vulnerability assessment — independent scan or review of results",
+        "Email security review — SPF, DKIM, DMARC, gateway filtering"
+      ],
+      "asd_hardening_guides": [
+        "Hardening Microsoft Windows 10 and Windows 11",
+        "Hardening Microsoft Windows Servers",
+        "Hardening Microsoft 365",
+        "Hardening Microsoft Azure",
+        "Hardening Amazon Web Services",
+        "Hardening Google Cloud",
+        "Hardening Apple iOS",
+        "Hardening Apple macOS",
+        "Hardening Linux Servers"
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "Reporting",
+      "description": "Document all findings and produce formal assessment outputs.",
+      "activities": [
+        "Collate and validate all findings",
+        "Rate each finding using ASD risk ratings (Extreme / High / Medium / Low / Negligible)",
+        "Prepare Statement of Applicability (SoA) — list all ISM controls, note applicability and compliance status",
+        "Prepare Security Assessment Report (SAR)",
+        "Draft Risk Treatment Plan (RTP) for all findings rated Medium or above",
+        "Prepare Executive Summary for Authorising Officer",
+        "Conduct debrief with system owner and CISO",
+        "Provide draft SAR to system owner for factual accuracy review",
+        "Finalise and deliver SAR to system owner and AO"
+      ],
+      "deliverables": [
+        "Security Assessment Report (SAR)",
+        "Statement of Applicability (SoA)",
+        "Risk Treatment Plan (RTP)",
+        "Executive Summary (for Authorising Officer)",
+        "Supplementary technical appendices (where required)"
+      ]
+    }
+  ],
+
+  "ism_control_groups": [
+    "Guidelines for Cyber Security Roles",
+    "Guidelines for Cyber Security Incidents",
+    "Guidelines for Outsourcing",
+    "Guidelines for Security Documentation",
+    "Guidelines for Physical Security",
+    "Guidelines for Personnel Security",
+    "Guidelines for Communications Infrastructure",
+    "Guidelines for Communications Devices and Services",
+    "Guidelines for Using Email",
+    "Guidelines for Network Management",
+    "Guidelines for Using the Internet",
+    "Guidelines for Software Development",
+    "Guidelines for Database Systems",
+    "Guidelines for Email Management",
+    "Guidelines for Enterprise Mobility",
+    "Guidelines for Online Services",
+    "Guidelines for Software Updates",
+    "Guidelines for User Application Hardening",
+    "Guidelines for Operating System Hardening",
+    "Guidelines for Authentication",
+    "Guidelines for Cryptography",
+    "Guidelines for Gateways",
+    "Guidelines for Data Transfers",
+    "Guidelines for System Monitoring",
+    "Guidelines for System Management",
+    "Guidelines for System Administration",
+    "Guidelines for Virtualisation",
+    "Guidelines for Cloud Computing",
+    "Guidelines for Evaluated Products"
+  ],
+
+  "statement_of_applicability": {
+    "description": "The SoA documents every ISM control, whether it is applicable to the system, and its current compliance status. It is a mandatory IRAP deliverable.",
+    "columns": [
+      "ISM Control ID",
+      "Control Description",
+      "Applicable (Yes / No / Not Applicable)",
+      "Compliance Status (Compliant / Non-Compliant / Partially Compliant / Not Assessed)",
+      "Implementation Notes",
+      "Evidence Reference",
+      "Finding Reference (if non-compliant)"
+    ],
+    "compliance_statuses": {
+      "Compliant": "Control is fully implemented and verified.",
+      "Partially Compliant": "Control is partially implemented — gaps exist.",
+      "Non-Compliant": "Control is not implemented.",
+      "Not Applicable": "Control does not apply to this system — justification required.",
+      "Not Assessed": "Control was not assessed in this assessment cycle."
+    }
+  },
+
+  "risk_treatment_plan": {
+    "description": "The RTP documents all findings and the agreed treatment approach. It is maintained by the system owner after the assessment.",
+    "fields": [
+      "Finding ID",
+      "ISM Control ID(s)",
+      "Finding Title",
+      "Finding Description",
+      "Risk Rating (Extreme / High / Medium / Low / Negligible)",
+      "Treatment Option (Mitigate / Accept / Avoid / Transfer)",
+      "Treatment Description",
+      "Responsible Owner",
+      "Target Remediation Date",
+      "Current Status (Open / In Progress / Closed / Accepted Risk)",
+      "Residual Risk Rating (after treatment)",
+      "Authorising Officer Acceptance (if risk accepted)",
+      "Review Date"
+    ],
+    "treatment_timelines": {
+      "Extreme": "Remediate BEFORE system goes live / immediately for operational systems. AO must formally acknowledge if system remains operational.",
+      "High": "Remediate within 30 days. AO risk acceptance required to continue operations.",
+      "Medium": "Remediate within 90 days.",
+      "Low": "Remediate within 12 months, or formally accept risk.",
+      "Negligible": "Monitor — no immediate action required."
+    }
+  },
+
+  "risk_ratings": {
+    "Extreme": "Immediate action required. Unacceptable risk. System should not be operated or placed in service until resolved.",
+    "High": "Action required within 30 days. System operation requires formal AO risk acceptance.",
+    "Medium": "Action required within 90 days.",
+    "Low": "Action required within 12 months or risk formally accepted.",
+    "Negligible": "Monitor — no immediate action required."
+  },
+
+  "classification_requirements": {
+    "UNOFFICIAL": "Apply controls at agency discretion. No formal IRAP required.",
+    "OFFICIAL": "Apply core ISM controls. No formal IRAP typically required, but recommended for large systems.",
+    "OFFICIAL:Sensitive": "Apply full ISM controls for OFFICIAL:Sensitive. IRAP strongly recommended for internet-facing or high-risk systems.",
+    "PROTECTED": "Full ISM controls mandatory. IRAP assessment required. Hosting must be on ASD-approved infrastructure.",
+    "SECRET": "Full ISM controls + additional SECRET-specific requirements. ASD must be consulted. Accredited facility required.",
+    "TOP SECRET": "Highest control requirements. ASD directly involved. Strictly controlled environments only."
+  },
+
+  "common_findings": [
+    {
+      "id": "IRAP-F001",
+      "title": "Multi-Factor Authentication Not Phishing-Resistant",
+      "control_ids": ["ISM-1681"],
+      "typical_risk": "High",
+      "description": "MFA is implemented but uses push notification or TOTP rather than a phishing-resistant method (FIDO2 / hardware token / certificate-based). PROTECTED systems require phishing-resistant MFA for all privileged users.",
+      "remediation": "Migrate privileged accounts to FIDO2 hardware security keys or certificate-based smart card authentication."
+    },
+    {
+      "id": "IRAP-F002",
+      "title": "Vulnerability Scan Results Older Than 90 Days",
+      "control_ids": ["ISM-1501"],
+      "typical_risk": "Medium",
+      "description": "Vulnerability scan results presented during assessment are older than 90 days and cannot be relied upon to reflect the current patch state.",
+      "remediation": "Conduct a fresh vulnerability scan and provide results to assessor. Implement fortnightly (minimum) automated scanning."
+    },
+    {
+      "id": "IRAP-F003",
+      "title": "Penetration Test Overdue (> 2 Years)",
+      "control_ids": ["ISM-0084"],
+      "typical_risk": "High",
+      "description": "The most recent penetration test is more than 2 years old. ISM requires penetration testing at least every 2 years and after significant changes.",
+      "remediation": "Commission a penetration test from an IRAP-endorsed penetration testing service. Address all High and Critical findings before next IRAP assessment."
+    },
+    {
+      "id": "IRAP-F004",
+      "title": "Privileged Access Review Overdue",
+      "control_ids": ["ISM-1175"],
+      "typical_risk": "High",
+      "description": "Privileged access accounts have not been reviewed and revalidated within the last 12 months as required by ISM-1175.",
+      "remediation": "Conduct an immediate privileged access review. Remove or disable accounts no longer required. Implement a process for quarterly review."
+    },
+    {
+      "id": "IRAP-F005",
+      "title": "Application Control Not Implemented on Servers",
+      "control_ids": ["ISM-1490"],
+      "typical_risk": "High",
+      "description": "Application control (allowlisting) is implemented on workstations but not on servers. ISM-1490 requires application control on all servers for PROTECTED systems.",
+      "remediation": "Implement application control on all servers using Microsoft Defender Application Control (MDAC) or equivalent. Begin with internet-facing servers."
+    },
+    {
+      "id": "IRAP-F006",
+      "title": "Cyber Security Incidents Not Reported to ASD",
+      "control_ids": ["ISM-1786"],
+      "typical_risk": "High",
+      "description": "The organisation does not have a process to report cyber security incidents to ASD as required by ISM-1786 for OFFICIAL:Sensitive and above systems.",
+      "remediation": "Establish an incident reporting process to ASD. Register with ASD ACSC Partner Program to access reporting mechanisms."
+    },
+    {
+      "id": "IRAP-F007",
+      "title": "Backup Restoration Not Tested Annually",
+      "control_ids": ["ISM-1515"],
+      "typical_risk": "Medium",
+      "description": "Backup restoration has not been tested within the last 12 months. There is no documented evidence that backups are recoverable.",
+      "remediation": "Conduct a full backup restoration test. Document the process, results, and recovery time. Schedule annual tests."
+    },
+    {
+      "id": "IRAP-F008",
+      "title": "Legacy / Unsupported Operating System in Use",
+      "control_ids": ["ISM-0109"],
+      "typical_risk": "Extreme",
+      "description": "One or more systems are running an operating system no longer supported by its vendor and not receiving security patches.",
+      "remediation": "Immediately isolate affected systems. Develop an urgent upgrade or decommission plan. AO must formally accept risk if systems remain operational."
+    },
+    {
+      "id": "IRAP-F009",
+      "title": "PowerShell v2 Enabled",
+      "control_ids": ["ISM-1673"],
+      "typical_risk": "Medium",
+      "description": "PowerShell version 2 is enabled on endpoints. PowerShell v2 does not support enhanced logging and can bypass security controls.",
+      "remediation": "Disable PowerShell v2 via Group Policy or DSC. Verify: Get-WindowsOptionalFeature -Online -FeatureName MicrosoftWindowsPowerShellV2"
+    },
+    {
+      "id": "IRAP-F010",
+      "title": "Just-in-Time Administration Not Implemented",
+      "control_ids": ["ISM-1784"],
+      "typical_risk": "Medium",
+      "description": "Privileged accounts have standing persistent access rather than time-limited JIT access. This increases risk from credential theft or insider threat.",
+      "remediation": "Implement JIT administration using Microsoft Entra PIM, CyberArk, or equivalent PAM tooling."
+    }
+  ],
+
+  "evidence_requirements_by_control_group": {
+    "Authentication": [
+      "MFA configuration screenshots",
+      "MFA enrollment reports (% of users enrolled)",
+      "Authentication policy documentation",
+      "Privileged account register with MFA method listed",
+      "MFA bypass/exception register"
+    ],
+    "Patching": [
+      "Vulnerability scan reports (< 90 days)",
+      "Patch management policy",
+      "Patch compliance dashboard/report",
+      "Change records for critical patches",
+      "Exception register for delayed patches"
+    ],
+    "Application Control": [
+      "Application control policy",
+      "Allowlist configuration export",
+      "Event logs showing blocked execution attempts",
+      "Exception register",
+      "Annual review record"
+    ],
+    "Access Control": [
+      "User access matrix",
+      "Privileged account register",
+      "Access review records (last 12 months)",
+      "Joiners/movers/leavers process documentation",
+      "PAM tool configuration (if in use)"
+    ],
+    "Backups": [
+      "Backup policy",
+      "Backup job logs (last 30 days)",
+      "Backup restoration test results",
+      "Backup access control configuration",
+      "Offsite/offline storage evidence"
+    ],
+    "Incident Response": [
+      "Incident response plan",
+      "Incident register (last 12 months)",
+      "ASD incident reporting process documentation",
+      "Incident response exercise results",
+      "Contact list for ASD/ACSC"
+    ],
+    "System Monitoring": [
+      "SIEM configuration and alert rules",
+      "Log retention policy and configuration",
+      "Log review records",
+      "Security event alert documentation",
+      "Audit log integrity controls"
+    ],
+    "Network Security": [
+      "Network architecture diagrams",
+      "Firewall rule base export",
+      "Network segmentation documentation",
+      "WAF configuration",
+      "TLS configuration evidence"
+    ]
+  },
+
+  "asd_endorsed_assessor_search": "https://www.cyber.gov.au/resources-business-and-government/assessment-and-evaluation-programs/irap/irap-assessors",
+  "acsc_partner_program": "https://www.cyber.gov.au/about-us/who-we-are/partnerships/acsc-partnership-program"
+}

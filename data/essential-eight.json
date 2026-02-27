@@ -1,0 +1,216 @@
+{
+  "framework": "ASD Essential Eight",
+  "version": "November 2023",
+  "source": "https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/essential-eight",
+  "strategies": [
+    {
+      "id": "E8-01",
+      "name": "Application Control",
+      "description": "Prevent execution of unapproved/malicious programs including .exe, DLL, scripts, and installers.",
+      "maturity_levels": {
+        "ML1": [
+          "Application control implemented on workstations to block execution of unapproved executables.",
+          "Microsoft's latest recommended block rules applied.",
+          "Allowed list updated at least every 12 months."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "Application control implemented on internet-facing servers.",
+          "Application control prevents execution of unapproved DLLs and scripts on workstations.",
+          "Allowed list updated at least every 12 months and when requested."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "Application control implemented on all servers.",
+          "Application control prevents execution of unapproved DLLs, scripts, and installers on workstations and servers.",
+          "Allowed list based on cryptographic hash, publisher certificate, or network path.",
+          "Exceptions documented, approved, and reviewed at least every 12 months.",
+          "Application control events logged and monitored."
+        ]
+      },
+      "ism_controls": ["ISM-0140", "ISM-1490", "ISM-1656"]
+    },
+    {
+      "id": "E8-02",
+      "name": "Patch Applications",
+      "description": "Patch/mitigate computers with 'extreme risk' vulnerabilities within 48 hours. Use the latest version of applications.",
+      "maturity_levels": {
+        "ML1": [
+          "Patches and updates for applications assessed as extreme risk applied within 48 hours of release.",
+          "Automated scanner used at least fortnightly to identify missing patches.",
+          "Applications no longer supported by vendors replaced."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "Patches assessed as high risk applied within 2 weeks.",
+          "Internet-facing services patched within 48 hours for extreme risk, 2 weeks for high risk."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "Patches assessed as moderate or lower risk applied within 1 month.",
+          "Automated scanner used at least weekly.",
+          "Patch compliance reports produced and reviewed."
+        ]
+      },
+      "ism_controls": ["ISM-1693", "ISM-1900", "ISM-1501"]
+    },
+    {
+      "id": "E8-03",
+      "name": "Configure Microsoft Office Macros",
+      "description": "Block macros from the internet, and allow only vetted macros either in trusted locations with limited write access or digitally signed with a trusted certificate.",
+      "maturity_levels": {
+        "ML1": [
+          "Microsoft Office macros disabled for users that do not have a demonstrated business requirement.",
+          "Microsoft Office macros blocked from the internet.",
+          "Allowed macro list maintained."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "Only macros running from within a network-connected path or digitally signed with a trusted certificate execute.",
+          "Macro antivirus scanning enabled.",
+          "Macro security settings prevent users from changing them."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "Only macros digitally signed by a trusted publisher execute.",
+          "Macro execution events logged and monitored.",
+          "Annual review of trusted publishers."
+        ]
+      },
+      "ism_controls": ["ISM-1489", "ISM-1691"]
+    },
+    {
+      "id": "E8-04",
+      "name": "User Application Hardening",
+      "description": "Configure web browsers to block Flash (ideally uninstall it), ads, and Java on the internet. Disable unneeded features in MS Office (e.g. OLE), web browsers and PDF viewers.",
+      "maturity_levels": {
+        "ML1": [
+          "Web browsers do not process Java from the internet.",
+          "Web browsers do not process web advertisements from the internet.",
+          "Internet Explorer 11 disabled or removed.",
+          "Web browser hardening configuration applied."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "PDF software configured to block access to internet.",
+          "PDF software hardening configuration applied.",
+          "Microsoft Office hardening configuration applied."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "PowerShell v2 disabled or removed.",
+          ".NET Framework 3.5 disabled if not required.",
+          "Command prompt and scripting environments disabled for users who do not have a business requirement.",
+          "User application hardening events logged and monitored."
+        ]
+      },
+      "ism_controls": ["ISM-1670", "ISM-1885", "ISM-1693"]
+    },
+    {
+      "id": "E8-05",
+      "name": "Restrict Administrative Privileges",
+      "description": "Restrict admin privileges to operating systems and applications based on user duties. Regularly revalidate the need for privileges. Don't use privileged accounts for reading email and web browsing.",
+      "maturity_levels": {
+        "ML1": [
+          "Privileged access to systems and applications limited to required access.",
+          "Privileged accounts not used to browse web or read email.",
+          "Privileged account requests go through a formal approval process.",
+          "Privileged access review conducted at least annually."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "Separate privileged and unprivileged accounts used.",
+          "Privileged accounts cannot access the internet.",
+          "Just-in-time administration implemented.",
+          "Privileged account activity logged."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "Privileged access workstations (PAWs) used for all privileged activities.",
+          "Administrative activity on systems logged and monitored.",
+          "Privileged account creation and changes reviewed.",
+          "Annual penetration testing of privileged access controls."
+        ]
+      },
+      "ism_controls": ["ISM-1175", "ISM-1507", "ISM-1784"]
+    },
+    {
+      "id": "E8-06",
+      "name": "Patch Operating Systems",
+      "description": "Patch/mitigate computers (including network devices) with 'extreme risk' vulnerabilities within 48 hours. Use the latest operating system version. Don't use unsupported versions.",
+      "maturity_levels": {
+        "ML1": [
+          "Extreme risk OS patches applied within 48 hours.",
+          "Automated scanner used at least fortnightly.",
+          "Unsupported operating systems replaced."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "High risk patches applied within 2 weeks.",
+          "Workstations and servers use latest or previous supported OS version.",
+          "Network devices patched for extreme risk within 48 hours, high risk within 2 weeks."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "Moderate or lower risk patches applied within 1 month.",
+          "Automated scanner used at least weekly.",
+          "Patch compliance reports reviewed by security team."
+        ]
+      },
+      "ism_controls": ["ISM-0109", "ISM-1501", "ISM-1900"]
+    },
+    {
+      "id": "E8-07",
+      "name": "Multi-Factor Authentication",
+      "description": "Use MFA for VPNs, RDP, SSH, and other remote access. Use MFA for all users when they perform privileged actions or access important data repositories.",
+      "maturity_levels": {
+        "ML1": [
+          "MFA used for remote access.",
+          "MFA used for privileged user accounts.",
+          "MFA used for internet-facing services."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "MFA uses phishing-resistant methods (e.g. FIDO2, certificate-based).",
+          "MFA used for all cloud services.",
+          "MFA bypass procedures documented and tightly controlled."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "MFA required for all users accessing sensitive data.",
+          "MFA events logged and monitored.",
+          "Annual review of MFA implementation.",
+          "Hardware security keys used for highest privilege accounts."
+        ]
+      },
+      "ism_controls": ["ISM-1173", "ISM-1679", "ISM-1681"]
+    },
+    {
+      "id": "E8-08",
+      "name": "Regular Backups",
+      "description": "Back up new/changed data, software, and configuration settings. Store backups disconnected from the internet. Retain backups for at least 3 months. Test restoration initially, annually, and when IT infrastructure changes.",
+      "maturity_levels": {
+        "ML1": [
+          "Backups of important data, software, and configuration performed at least daily.",
+          "Backups stored separately from the primary system.",
+          "Backup restoration tested at least annually."
+        ],
+        "ML2": [
+          "All ML1 controls met.",
+          "Backups stored in an offline or immutable state.",
+          "Backup retention of at least 3 months.",
+          "Privileged access to backup systems limited.",
+          "Backup integrity verified."
+        ],
+        "ML3": [
+          "All ML2 controls met.",
+          "Backups tested as part of disaster recovery exercises.",
+          "Backup and recovery events logged and monitored.",
+          "Ransomware-resilient backup architecture (air-gapped or immutable).",
+          "Recovery time and recovery point objectives defined and tested."
+        ]
+      },
+      "ism_controls": ["ISM-1511", "ISM-1515", "ISM-1517"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-4-6",
+  "description": "AU GRC Agent — Australian IRAP / Essential Eight compliance assessment",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[AU GRC] Tool use complete'"
+          }
+        ]
+      }
+    ]
+  }
+}

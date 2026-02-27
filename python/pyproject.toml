@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "au-grc-agent"
+version = "0.1.0"
+description = "Australian IRAP / Essential Eight GRC agent using Claude"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.55.0",
+    "python-dotenv>=1.0.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+au-grc-agent = "au_grc_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
